@@ -1,0 +1,8 @@
+{
+  "name": "Frontier Engineers",
+  "short_name": "Frontier",
+  "icons": [{ "src": "/assets/img/apple-touch-icon.png", "sizes": "512x512", "type": "image/png" }],
+  "theme_color": "#01122a",
+  "background_color": "#01122a",
+  "display": "browser"
+}
