@@ -216,35 +216,17 @@ section { scroll-margin-top: 70px; }
 @media (max-width: 520px) { .pillars { grid-template-columns: 1fr; } }
 
 /* ---------- Services ---------- */
-.services { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1px; background: var(--line-dark); border: 1px solid var(--line-dark); }
-.service {
-  grid-column: span 2; background: var(--navy-900); padding: clamp(28px, 3vw, 44px);
-  display: flex; flex-direction: column; min-height: 420px; position: relative; overflow: hidden;
-  transition: background .35s var(--ease);
+.service-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line-dark); }
+.service-list li {
+  display: grid; grid-template-columns: 64px minmax(220px, 1fr) 1.4fr; gap: 24px; align-items: baseline;
+  padding: 28px 0; border-bottom: 1px solid var(--line-dark);
 }
-.service:nth-child(4), .service:nth-child(5) { grid-column: span 3; }
-.service::after {
-  content: ""; position: absolute; left: 0; top: 0; height: 2px; width: 0; background: var(--steel); transition: width .5s var(--ease);
-}
-.service:hover { background: #04234d; }
-.service:hover::after { width: 100%; }
-.service-num { font-size: 13px; font-weight: 700; letter-spacing: .2em; color: var(--steel); }
-.service-icon { width: 44px; height: 44px; color: var(--white); margin: 36px 0 28px; }
-.service h3 { color: var(--white); font-size: 24px; margin-bottom: 14px; }
-.service p { color: rgba(255,255,255,.7); font-size: 16px; margin: 0 0 22px; }
-.service ul { list-style: none; padding: 0; margin: auto 0 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.service li {
-  font-size: 12px; letter-spacing: .06em; color: rgba(255,255,255,.82);
-  border: 1px solid var(--line-dark); padding: 5px 10px; border-radius: 40px;
-}
-@media (max-width: 1000px) {
-  .services { grid-template-columns: 1fr 1fr; }
-  .service, .service:nth-child(4), .service:nth-child(5) { grid-column: span 1; }
-  .service:nth-child(5) { grid-column: span 2; }
-}
-@media (max-width: 640px) {
-  .services { grid-template-columns: 1fr; }
-  .service, .service:nth-child(5) { grid-column: span 1; min-height: 0; }
+.sl-num { font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--steel); }
+.service-list h3 { color: var(--white); font-size: clamp(22px, 2.2vw, 28px); }
+.service-list p { margin: 0; color: rgba(255,255,255,.72); font-size: 17px; }
+@media (max-width: 760px) {
+  .service-list li { grid-template-columns: 44px 1fr; gap: 6px 12px; padding: 22px 0; }
+  .service-list p { grid-column: 2; }
 }
 
 /* ---------- Process ---------- */

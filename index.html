@@ -37,7 +37,7 @@
       window.addEventListener("pageshow", function (e) { if (e.persisted) window.scrollTo(0, 0); });
     })();
   </script>
-  <link rel="stylesheet" href="assets/css/site.css?v=14">
+  <link rel="stylesheet" href="assets/css/site.css?v=15">
 
   <script type="application/ld+json">
   {
@@ -142,67 +142,13 @@
           </div>
         </div>
 
-        <div class="services">
-          <article class="service reveal">
-            <span class="service-num">01</span>
-            <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M10 44V6l26 0M10 10h30M36 6v8M36 14v6"/><path d="M10 6l8 4M18 6l-8 4M18 6l8 4M26 6l-8 4M26 6l8 4M34 6l-8 4"/><rect x="31" y="20" width="10" height="7"/><path d="M4 44h40M6 44V34h10v10"/>
-            </svg>
-            <h3>Construction Management</h3>
-            <p>Owner-side oversight that keeps scope, schedule, budget, and quality aligned from pre-construction through closeout.</p>
-            <ul aria-label="Includes">
-              <li>Pre-construction planning</li><li>Schedule &amp; cost control</li><li>Site inspections</li><li>Closeout</li>
-            </ul>
-          </article>
-
-          <article class="service reveal">
-            <span class="service-num">02</span>
-            <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <path d="M6 42L42 42 6 6z"/><path d="M13 35h11L13 24z"/><path d="M6 14h4M6 22h4M6 30h4M14 42v-4M22 42v-4M30 42v-4"/><circle cx="36" cy="12" r="6"/><path d="M36 4v2M36 18v2M28 12h2M42 12h2"/>
-            </svg>
-            <h3>Engineering Design</h3>
-            <p>Practical, code-compliant engineering design and drawing packages developed from accurate existing-conditions data.</p>
-            <ul aria-label="Includes">
-              <li>Site &amp; civil design</li><li>Design development</li><li>Permit drawings</li><li>Constructability review</li>
-            </ul>
-          </article>
-
-          <article class="service reveal">
-            <span class="service-num">03</span>
-            <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <rect x="5" y="5" width="38" height="38"/><path d="M5 17h38M5 31h38M17 5v38M31 5v38" stroke-dasharray="2 3"/><path d="M11 11h14v12h12v14H11z" stroke-width="2"/>
-            </svg>
-            <h3>As-Builts</h3>
-            <p>Accurate as-built drawings and models that document what was actually constructed, for operations, renovation, and records.</p>
-            <ul aria-label="Includes">
-              <li>Floor plans &amp; elevations</li><li>CAD &amp; BIM deliverables</li><li>Existing conditions</li><li>Field verification</li>
-            </ul>
-          </article>
-
-          <article class="service reveal">
-            <span class="service-num">04</span>
-            <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <circle cx="24" cy="24" r="19"/><ellipse cx="24" cy="24" rx="19" ry="7"/><path d="M24 5v38"/><circle cx="24" cy="24" r="3.5" fill="currentColor"/><path d="M24 24l12-12M24 24l14 6M24 24l-9 14" stroke-dasharray="1.5 2.5"/>
-            </svg>
-            <h3>360° LiDAR Scanning</h3>
-            <p>High-density terrestrial laser scanning that captures complete, measurable 3D point clouds of buildings, plants, and sites, often in a single mobilization.</p>
-            <ul aria-label="Includes">
-              <li>Registered point clouds</li><li>Scan-to-BIM / CAD</li><li>360° panoramic imagery</li><li>Clash &amp; deviation analysis</li>
-            </ul>
-          </article>
-
-          <article class="service reveal">
-            <span class="service-num">05</span>
-            <svg class="service-icon" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-              <rect x="18" y="19" width="12" height="9" rx="2"/><path d="M18 21l-8-7M30 21l8-7M18 26l-8 7M30 26l8 7"/><ellipse cx="10" cy="13" rx="7" ry="2"/><ellipse cx="38" cy="13" rx="7" ry="2"/><ellipse cx="10" cy="34" rx="7" ry="2"/><ellipse cx="38" cy="34" rx="7" ry="2"/><circle cx="24" cy="30.5" r="2"/>
-            </svg>
-            <h3>Drone Photo &amp; Video</h3>
-            <p>Aerial photography, video, and mapping flown by FAA-certificated remote pilots, for progress documentation, inspections, and marketing.</p>
-            <ul aria-label="Includes">
-              <li>Progress documentation</li><li>Orthomosaics &amp; mapping</li><li>Inspections</li><li>Cinematic 4K video</li>
-            </ul>
-          </article>
-        </div>
+        <ol class="service-list reveal">
+          <li><span class="sl-num">01</span><h3>Construction Management</h3><p>Owner-side oversight of scope, schedule, budget, and quality.</p></li>
+          <li><span class="sl-num">02</span><h3>Engineering Design</h3><p>Code-compliant civil design and permit-ready drawings.</p></li>
+          <li><span class="sl-num">03</span><h3>As-Builts</h3><p>Accurate drawings and models of what was actually built.</p></li>
+          <li><span class="sl-num">04</span><h3>360&deg; LiDAR Scanning</h3><p>Measurable 3D point clouds of buildings, facilities, and sites.</p></li>
+          <li><span class="sl-num">05</span><h3>Drone Photo &amp; Video</h3><p>Aerial photography, video, and mapping by FAA-certificated remote pilots.</p></li>
+        </ol>
       </div>
     </section>
 
@@ -398,6 +344,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/site.js?v=14" defer></script>
+  <script src="assets/js/site.js?v=15" defer></script>
 </body>
 </html>
