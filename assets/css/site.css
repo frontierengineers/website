@@ -131,10 +131,14 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
 
 /* ---------- Hero ---------- */
 .hero {
-  position: relative; margin-top: var(--header-h, 68px); aspect-ratio: 16 / 9; display: flex; align-items: flex-end;
-  color: var(--white); background: var(--ink) url("../img/hero-poster.jpg") center/cover no-repeat; overflow: hidden;
+  position: relative; margin-top: var(--header-h, 68px); display: flex; align-items: flex-end;
+  /* Full 16:9 video when it fits; otherwise fill the screen below the header, trimming the top. */
+  height: min(56.25vw, calc(100vh - var(--header-h, 68px)));
+  height: min(56.25vw, calc(100svh - var(--header-h, 68px)));
+  min-height: 420px;
+  color: var(--white); background: var(--ink) url("../img/hero-poster.jpg") center bottom/cover no-repeat; overflow: hidden;
 }
-.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center bottom; }
 .hero::after {
   content: ""; position: absolute; inset: 0; pointer-events: none;
   background:
@@ -383,7 +387,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 /* Hero: show the whole 16:9 video. On phones the text sits below the video. */
 .hero h1 { font-size: clamp(40px, 6.4vw, 104px); margin-bottom: clamp(20px, 2.4vw, 32px); }
 @media (max-width: 760px) {
-  .hero { display: block; aspect-ratio: auto; background: var(--navy-900); }
+  .hero { display: block; height: auto; min-height: 0; background: var(--navy-900); }
   .hero-video { position: relative; inset: auto; height: auto; aspect-ratio: 16 / 9; background: var(--ink) url("../img/hero-poster.jpg") center/cover no-repeat; }
   .hero::after { display: none; }
   .hero-content { padding-top: 32px; padding-bottom: 48px; }
