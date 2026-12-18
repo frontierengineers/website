@@ -178,7 +178,7 @@
         })
         .then(function () {
           submit.disabled = false;
-          submit.querySelector(".btn-label").textContent = "Send inquiry";
+          submit.querySelector(".btn-label").textContent = "Send Inquiry";
         });
     });
 

@@ -4,6 +4,15 @@
    avoids sending visitor IP addresses to third parties).
    ========================================================================== */
 
+/* Inter (SIL Open Font License, see assets/fonts/Inter-OFL.txt), served from this site. */
+@font-face {
+  font-family: "Inter";
+  font-style: normal;
+  font-weight: 500 700;
+  font-display: swap;
+  src: url("../fonts/inter-latin.woff2") format("woff2");
+}
+
 :root {
   --navy: #021f47;
   --navy-900: #01122a;
@@ -17,6 +26,7 @@
   --line: rgba(2, 31, 71, 0.12);
   --line-dark: rgba(255, 255, 255, 0.14);
 
+  --font-ui: "Inter", "Segoe UI", Arial, sans-serif;
   --font: "Helvetica Neue", "Segoe UI", Arial, system-ui, -apple-system, sans-serif;
   --wrap: 1240px;
   --gutter: clamp(20px, 4vw, 48px);
@@ -61,7 +71,7 @@ button { font: inherit; }
 /* ---------- Type ---------- */
 .eyebrow {
   display: inline-flex; align-items: center; gap: 12px;
-  font-size: 12px; font-weight: 700; letter-spacing: .22em; text-transform: uppercase;
+  font-family: var(--font-ui); font-size: 14px; font-weight: 600; letter-spacing: 0;
   color: var(--steel-dim);
 }
 .eyebrow::before { content: ""; width: 28px; height: 1px; background: currentColor; }
@@ -78,7 +88,7 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
   min-height: 52px; padding: 0 28px;
-  font-size: 13px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+  font-family: var(--font-ui); font-size: 15px; font-weight: 600; letter-spacing: -.005em;
   text-decoration: none; border: 1px solid transparent; border-radius: var(--radius);
   cursor: pointer; transition: background .25s var(--ease), color .25s var(--ease), border-color .25s var(--ease), transform .25s var(--ease);
 }
@@ -105,8 +115,8 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
 
 .nav { display: flex; align-items: center; gap: 36px; }
 .nav a:not(.btn) {
-  color: rgba(255,255,255,.86); text-decoration: none; font-size: 13px; font-weight: 600;
-  letter-spacing: .14em; text-transform: uppercase; position: relative; padding: 6px 0;
+  color: rgba(255,255,255,.86); text-decoration: none; font-family: var(--font-ui); font-size: 15px; font-weight: 600;
+  letter-spacing: -.005em; position: relative; padding: 6px 0;
 }
 .nav a:not(.btn)::after { content: ""; position: absolute; left: 0; right: 100%; bottom: 0; height: 1px; background: var(--steel); transition: right .3s var(--ease); }
 .nav a:not(.btn):hover { color: var(--white); }
@@ -160,7 +170,7 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
   position: absolute; right: var(--gutter); bottom: 28px; z-index: 3;
   display: inline-flex; align-items: center; gap: 10px; background: rgba(1,18,42,.5); color: var(--white);
   border: 1px solid rgba(255,255,255,.35); border-radius: 40px; padding: 8px 16px 8px 10px; cursor: pointer;
-  font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+  font-family: var(--font-ui); font-size: 13px; font-weight: 600;
   backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
 }
 .video-toggle:hover { border-color: var(--white); }
@@ -257,7 +267,7 @@ section { scroll-margin-top: 70px; }
 .contact h2 { margin: 18px 0 24px; font-size: clamp(36px, 5.4vw, 72px); }
 .contact-details { list-style: none; padding: 0; margin: 0; border-top: 1px solid var(--line-dark); }
 .contact-details li { padding: 18px 0; border-bottom: 1px solid var(--line-dark); display: grid; grid-template-columns: 110px 1fr; gap: 12px; }
-.contact-details span { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--steel); padding-top: 3px; }
+.contact-details span { font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--steel); padding-top: 3px; }
 .contact-details a { text-decoration: none; }
 .contact-details a:hover { text-decoration: underline; }
 @media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
@@ -266,7 +276,7 @@ section { scroll-margin-top: 70px; }
 .site-footer { background: var(--ink); color: rgba(255,255,255,.62); font-size: 14px; padding: 72px 0 36px; }
 .footer-top { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 40px; padding-bottom: 48px; border-bottom: 1px solid var(--line-dark); }
 .footer-top img { height: 44px; width: auto; margin-bottom: 18px; }
-.footer-top h4 { margin: 0 0 16px; color: var(--white); font-size: 12px; letter-spacing: .2em; text-transform: uppercase; }
+.footer-top h4 { margin: 0 0 16px; color: var(--white); font-family: var(--font-ui); font-size: 15px; font-weight: 600; }
 .footer-top ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .footer-top a { text-decoration: none; }
 .footer-top a:hover { color: var(--white); text-decoration: underline; }
@@ -302,7 +312,7 @@ dialog.modal[open] { animation: modalIn .35s var(--ease); }
 .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px; }
 .form-grid .full { grid-column: 1 / -1; }
 @media (max-width: 560px) { .form-grid { grid-template-columns: 1fr; } }
-.field label, .field legend { display: block; font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--navy); margin-bottom: 8px; }
+.field label, .field legend { display: block; font-family: var(--font-ui); font-size: 14px; font-weight: 600; color: var(--navy); margin-bottom: 8px; }
 .field .req { color: #b3261e; }
 .field input, .field select, .field textarea {
   width: 100%; font: inherit; font-size: 16px; color: var(--text); background: var(--paper);
@@ -353,7 +363,7 @@ fieldset.field { border: 0; padding: 0; margin: 0; }
 .legal li { margin-bottom: 6px; }
 .legal a { color: var(--navy); }
 .legal .toc { background: var(--paper); border-left: 3px solid var(--navy); padding: 22px 28px; margin-bottom: 20px; }
-.legal .toc h2 { margin: 0 0 10px; font-size: 14px; letter-spacing: .18em; text-transform: uppercase; }
+.legal .toc h2 { margin: 0 0 10px; font-family: var(--font-ui); font-size: 16px; font-weight: 600; letter-spacing: 0; }
 .legal .toc ol { margin: 0; padding-left: 20px; columns: 2; column-gap: 40px; }
 @media (max-width: 600px) { .legal .toc ol { columns: 1; } }
 .legal table { width: 100%; border-collapse: collapse; margin: 16px 0; font-size: 15px; }

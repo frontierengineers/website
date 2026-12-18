@@ -28,4 +28,5 @@ The `CNAME` file holds the custom domain; DNS for frontierengineers.com is manag
 - `privacy.html`, `terms.html`, `accessibility.html`: legal pages
 - `assets/video/hero-1080.mp4` (desktop) and `hero-540.mp4` (mobile): compressed from the 4K original
 - `assets/img/`: logos (white and navy), favicon, poster frame, social share image
+- `assets/fonts/`: Inter (menu, buttons, labels), self-hosted under the SIL Open Font License
 - `robots.txt`, `sitemap.xml`, `site.webmanifest`
