@@ -10,7 +10,23 @@
   
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
   <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-  <link rel="stylesheet" href="/assets/css/site.css?v=7">
+  <script>
+    /* On refresh, always start at the top (ignore saved scroll position and any #section in the URL). */
+    (function () {
+      if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+      var nav = performance.getEntriesByType && performance.getEntriesByType("navigation")[0];
+      var isReload = nav ? nav.type === "reload" : (performance.navigation && performance.navigation.type === 1);
+      if (isReload && location.hash) history.replaceState(null, "", location.pathname + location.search);
+      if (isReload || !location.hash) {
+        var top = function () { window.scrollTo(0, 0); };
+        top();
+        window.addEventListener("DOMContentLoaded", top);
+        window.addEventListener("load", top);
+      }
+      window.addEventListener("pageshow", function (e) { if (e.persisted) window.scrollTo(0, 0); });
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/site.css?v=8">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -87,6 +103,6 @@
       </div>
     </div>
   </footer>
-  <script src="/assets/js/site.js?v=7" defer></script>
+  <script src="/assets/js/site.js?v=8" defer></script>
 </body>
 </html>
