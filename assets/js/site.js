@@ -11,6 +11,9 @@
   /* ---- Header state ---- */
   var header = document.querySelector(".site-header");
   if (header) {
+    var setH = function () { document.documentElement.style.setProperty("--header-h", header.offsetHeight + "px"); };
+    setH();
+    window.addEventListener("resize", setH);
     var forceSolid = header.hasAttribute("data-solid");
     var onScroll = function () { header.classList.toggle("is-solid", forceSolid || window.scrollY > 40); };
     onScroll();
