@@ -74,15 +74,31 @@
     }
   }
 
-  /* ---- Reveal on scroll ---- */
-  var reveals = document.querySelectorAll(".reveal");
+  /* ---- Reveal on scroll ----
+     Content fades in as it scrolls into view. Anything already on screen is shown
+     immediately, and several fallbacks make sure nothing can stay invisible
+     (some mobile browsers skip the visibility callback after a refresh or "back"). */
+  var reveals = [].slice.call(document.querySelectorAll(".reveal"));
+  function showInView() {
+    var limit = window.innerHeight || document.documentElement.clientHeight;
+    reveals.forEach(function (el) {
+      if (!el.classList.contains("is-in") && el.getBoundingClientRect().top < limit) el.classList.add("is-in");
+    });
+  }
+  function showAll() { reveals.forEach(function (el) { el.classList.add("is-in"); }); }
   if ("IntersectionObserver" in window && !reduceMotion) {
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); } });
-    }, { rootMargin: "0px 0px -8% 0px" });
+    }, { threshold: 0 });
     reveals.forEach(function (el) { io.observe(el); });
+    showInView();
+    window.addEventListener("load", showInView);
+    window.addEventListener("scroll", showInView, { passive: true });
+    window.addEventListener("resize", showInView);
+    window.addEventListener("pageshow", showInView);
+    setTimeout(showInView, 400);
   } else {
-    reveals.forEach(function (el) { el.classList.add("is-in"); });
+    showAll();
   }
 
   /* ---- Contact dialog ---- */
