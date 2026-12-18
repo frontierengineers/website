@@ -97,7 +97,7 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
   transition: background .35s var(--ease), box-shadow .35s var(--ease), padding .35s var(--ease);
   padding: 22px 0;
 }
-.site-header.is-solid { background: rgba(1, 18, 42, .94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); padding: 12px 0; box-shadow: 0 1px 0 var(--line-dark); }
+.site-header.is-solid { background: var(--navy); padding: 12px 0; box-shadow: 0 1px 0 var(--line-dark); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: block; line-height: 0; }
 .brand img { height: 46px; width: auto; transition: height .35s var(--ease); }
@@ -131,7 +131,7 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
 
 /* ---------- Hero ---------- */
 .hero {
-  position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: flex-end;
+  position: relative; min-height: max(480px, 66vh); min-height: max(480px, 66svh); display: flex; align-items: flex-end;
   color: var(--white); background: var(--ink) url("../img/hero-poster.jpg") center/cover no-repeat; overflow: hidden;
 }
 .hero-video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
@@ -141,9 +141,9 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
     linear-gradient(180deg, rgba(1,18,42,.55) 0%, rgba(1,18,42,0) 28%),
     linear-gradient(0deg, rgba(1,12,28,.92) 0%, rgba(1,18,42,.45) 45%, rgba(1,18,42,.15) 100%);
 }
-.hero-content { position: relative; z-index: 2; padding-bottom: clamp(64px, 11vh, 120px); padding-top: 140px; }
+.hero-content { position: relative; z-index: 2; padding-bottom: clamp(56px, 9vh, 96px); padding-top: 120px; }
 .hero h1 {
-  font-size: clamp(42px, 7.2vw, 104px); letter-spacing: -.035em; line-height: .98; max-width: 14ch; margin: 22px 0 26px;
+  font-size: clamp(42px, 7.2vw, 104px); letter-spacing: -.035em; line-height: .98; max-width: 14ch; margin: 0 0 32px;
 }
 .hero h1 em { font-style: normal; color: var(--steel); }
 .hero .lede { color: rgba(255,255,255,.8); max-width: 56ch; margin: 0 0 38px; }
@@ -166,11 +166,12 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
   position: absolute; left: 50%; bottom: 26px; z-index: 3; transform: translateX(-50%);
   width: 1px; height: 54px; background: linear-gradient(var(--white), transparent); opacity: .6;
 }
-@media (max-width: 700px) { .scroll-cue { display: none; } .video-toggle { bottom: 18px; } }
+@media (max-width: 700px) { .video-toggle { bottom: 18px; } }
+.scroll-cue { display: none; }
 
 /* ---------- Capability strip ---------- */
 .strip { background: var(--navy-900); color: rgba(255,255,255,.75); border-top: 1px solid var(--line-dark); }
-.strip ul { list-style: none; margin: 0; padding: 22px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 28px; }
+.strip ul { list-style: none; margin: 0 auto; padding: 22px var(--gutter); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 14px 28px; }
 .strip li { font-size: 12px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; display: flex; align-items: center; gap: 12px; }
 .strip li::before { content: ""; width: 6px; height: 6px; background: var(--steel); transform: rotate(45deg); }
 
