@@ -250,18 +250,6 @@ section { scroll-margin-top: 70px; }
 @media (max-width: 900px) { .process { grid-template-columns: 1fr 1fr; row-gap: 64px; } }
 @media (max-width: 560px) { .process { grid-template-columns: 1fr; } }
 
-/* ---------- Feature band ---------- */
-.band { position: relative; color: var(--white); background: var(--ink) url("../img/skyline.jpg") center/cover no-repeat; }
-.band::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(1,12,28,.94) 0%, rgba(1,18,42,.7) 55%, rgba(1,18,42,.35) 100%); }
-.band .wrap { position: relative; }
-.band-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
-.band h2 { margin: 18px 0 22px; }
-.band dl { margin: 0; display: grid; gap: 0; border-top: 1px solid var(--line-dark); }
-.band dl div { display: grid; grid-template-columns: 150px 1fr; gap: 16px; padding: 18px 0; border-bottom: 1px solid var(--line-dark); }
-.band dt { font-size: 12px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--steel); padding-top: 3px; }
-.band dd { margin: 0; color: rgba(255,255,255,.82); font-size: 16px; }
-@media (max-width: 860px) { .band-grid { grid-template-columns: 1fr; } .band dl div { grid-template-columns: 1fr; gap: 4px; } }
-
 /* ---------- Contact ---------- */
 .contact { background: var(--navy); color: var(--white); position: relative; overflow: hidden; }
 .contact-mark { position: absolute; right: -60px; bottom: -80px; width: 460px; opacity: .06; pointer-events: none; }

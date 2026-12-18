@@ -37,7 +37,7 @@
       window.addEventListener("pageshow", function (e) { if (e.persisted) window.scrollTo(0, 0); });
     })();
   </script>
-  <link rel="stylesheet" href="assets/css/site.css?v=10">
+  <link rel="stylesheet" href="assets/css/site.css?v=11">
 
   <script type="application/ld+json">
   {
@@ -81,9 +81,9 @@
           <span class="sr-only">Close menu</span>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
         </button>
+        <a href="#about">About Us</a>
         <a href="#services">Services</a>
         <a href="#approach">Approach</a>
-        <a href="#capture">Reality Capture</a>
         <a href="#contact">Contact</a>
         <a class="btn btn-light" href="#contact" data-open-contact>Start a Project</a>
       </nav>
@@ -117,7 +117,7 @@
 
 
     <!-- ================= Intro ================= -->
-    <section class="section" aria-labelledby="intro-title">
+    <section class="section" id="about" aria-labelledby="intro-title">
       <div class="wrap intro-grid">
         <div class="reveal">
           <p class="eyebrow">Who we are</p>
@@ -224,29 +224,6 @@
           <li class="reveal"><h3>Manage</h3><p>Construction is overseen for scope, schedule, cost, and quality, with clear reporting throughout.</p></li>
           <li class="reveal"><h3>Deliver</h3><p>As-builts and final documentation give owners an accurate record for years of operation.</p></li>
         </ol>
-      </div>
-    </section>
-
-    <!-- ================= Reality capture band ================= -->
-    <section class="section band on-dark" id="capture" aria-labelledby="capture-title">
-      <div class="wrap band-grid">
-        <div class="reveal">
-          <p class="eyebrow">Reality Capture</p>
-          <h2 id="capture-title">See every detail, before anyone sets foot on site.</h2>
-          <p class="lede">Ground-based LiDAR and drone imaging combine into a complete digital record of your site, from rooftop equipment to below-grade utilities, ready for design, coordination, and stakeholder review.</p>
-          <p style="margin-top:32px">
-            <a class="btn btn-light" href="#contact" data-open-contact data-service="360° LiDAR">
-              Scope a Scan
-              <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 8h13M9 3l5 5-5 5"/></svg>
-            </a>
-          </p>
-        </div>
-        <dl class="reveal">
-          <div><dt>Deliverables</dt><dd>Point clouds, 3D models, 2D CAD, orthomosaics, 360° tours, photo &amp; video</dd></div>
-          <div><dt>Formats</dt><dd>Industry-standard formats compatible with common CAD, BIM, and GIS platforms</dd></div>
-          <div><dt>Applications</dt><dd>Renovation, retrofit, facility management, progress tracking, inspection, marketing</dd></div>
-          <div><dt>Airspace</dt><dd>Flights conducted under FAA Part 107 with required authorizations</dd></div>
-        </dl>
       </div>
     </section>
 
@@ -393,8 +370,8 @@
         <div>
           <h4>Company</h4>
           <ul>
+            <li><a href="#about">About Us</a></li>
             <li><a href="#approach">Approach</a></li>
-            <li><a href="#capture">Reality Capture</a></li>
             <li><a href="#contact" data-open-contact>Contact</a></li>
           </ul>
         </div>
@@ -423,6 +400,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/site.js?v=10" defer></script>
+  <script src="assets/js/site.js?v=11" defer></script>
 </body>
 </html>
