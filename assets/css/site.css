@@ -28,6 +28,7 @@
 
   --font-ui: "Inter", "Segoe UI", Arial, sans-serif;
   --font: "Helvetica Neue", "Segoe UI", Arial, system-ui, -apple-system, sans-serif;
+  --header-h: 68px;
   --wrap: 1240px;
   --gutter: clamp(20px, 4vw, 48px);
   --radius: 2px;
@@ -104,13 +105,14 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
 /* ---------- Header ---------- */
 .site-header {
   position: fixed; inset: 0 0 auto 0; z-index: 50;
-  transition: background .35s var(--ease), box-shadow .35s var(--ease), padding .35s var(--ease);
   padding: 22px 0;
 }
-.site-header.is-solid { background: var(--navy); padding: 12px 0; box-shadow: 0 1px 0 var(--line-dark); }
+.site-header.is-solid { background: var(--navy); padding: 0; box-shadow: 0 1px 0 var(--line-dark); }
+/* Fixed header height: content below is offset by exactly this, no measuring needed. */
+.site-header.is-solid .header-inner { height: var(--header-h); }
 .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .brand { display: block; line-height: 0; }
-.brand img { height: 46px; width: auto; transition: height .35s var(--ease); }
+.brand img { height: 38px; width: auto; }
 .is-solid .brand img { height: 38px; }
 
 .nav { display: flex; align-items: center; gap: 36px; }
@@ -141,10 +143,10 @@ h3 { font-size: 22px; letter-spacing: -.01em; line-height: 1.2; }
 
 /* ---------- Hero ---------- */
 .hero {
-  position: relative; margin-top: var(--header-h, 68px); display: flex; align-items: flex-end;
+  position: relative; margin-top: var(--header-h); display: flex; align-items: flex-end;
   /* Full 16:9 video when it fits; otherwise fill the screen below the header, trimming the top. */
-  height: min(56.25vw, calc(100vh - var(--header-h, 68px)));
-  height: min(56.25vw, calc(100svh - var(--header-h, 68px)));
+  height: min(56.25vw, calc(100vh - var(--header-h)));
+  height: min(56.25vw, calc(100svh - var(--header-h)));
   min-height: 420px;
   color: var(--white); background: var(--ink) url("../img/hero-poster.jpg") center 70%/cover no-repeat; overflow: hidden;
 }
